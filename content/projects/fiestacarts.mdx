@@ -1,0 +1,62 @@
+---
+title: "Fiestacarts"
+category: engineering
+status: production
+year: "2025"
+tech:
+  - React Native
+  - Node.js
+  - PostgreSQL
+  - Google Maps API
+  - Stripe
+  - Firebase
+  - TypeScript
+excerpt: "Final Year Project — a mobile app connecting customers to street food vendors with real-time GPS tracking, online ordering, vendor ratings, and community engagement built around food festivals."
+client: "Final Year Project"
+repo: ""
+live: ""
+---
+
+Street food is one of the oldest forms of commerce. It is also one of the least digitised. Vendors move, schedules shift, and customers rely on word of mouth and memory to find the cart they are looking for. Fiestacarts was our team's answer to that problem — and our Final Year Project.
+
+The brief was simple: build the infrastructure that street food vendors have never had access to, and make it as easy to use as ordering from a restaurant.
+
+## The Customer Side
+
+### Real-Time Vendor Discovery
+
+The app opens to an interactive map showing active vendors in the user's area, updated in real time via GPS. Each pin shows the vendor name, cuisine type, current wait time, and distance. Filters by category, rating, and distance narrow the view for users who know what they want.
+
+Vendors who are setting up or closing down can update their status from their own interface; the map reflects changes within seconds.
+
+### Online Ordering
+
+Customers browse menus, customise orders, and pay within the app. The payment layer runs on Stripe with support for saved cards. Order confirmation goes to both the customer and the vendor immediately; a live status tracker shows preparation progress and estimated pickup time.
+
+### Vendor Ratings and Reviews
+
+After each order, customers rate the vendor and leave a short review. Ratings are aggregated on vendor profiles and factored into the map's default sort order. Vendors with higher ratings surface first — the system rewards quality without requiring advertising spend.
+
+## The Vendor Side
+
+Vendors have a dedicated interface for managing their menu, toggling availability, updating their GPS location, viewing incoming orders, and tracking their rating history. Onboarding is designed for non-technical users: menu creation takes under ten minutes, and location tracking is a single toggle.
+
+<PullQuote>
+The best street food is the food you can actually find. Everything else is just cooking.
+</PullQuote>
+
+## Food Festival Mode
+
+Fiestacarts has a dedicated event layer for food festivals. Festival organisers can create a bounded map area with a curated vendor list, a shared event schedule, and community engagement features — polls, photo sharing, crowd-sourced dish recommendations. Festival attendees see a specialised view that surfaces event-specific content over the general map.
+
+This was the feature that made the project feel complete. Street food is not just transactional — it is communal. The festival mode gave that dimension somewhere to live.
+
+## What We Built and What We Learned
+
+The project was built by a team of four over two semesters. The technical challenges that turned out to matter most were not the ones we anticipated: real-time GPS sync at scale, handling vendor location drift (vendors move, GPS fluctuates), and building a rating system that couldn't be gamed by repeat orders from the same account.
+
+The non-technical challenge that turned out to matter most: designing for vendors who had never used a business app before. The interface went through four significant revisions based on feedback sessions with actual street food vendors in Karachi.
+
+---
+
+Fiestacarts shipped. The code works. The vendors in our test cohort used it, and some of them still do. For a Final Year Project, that is the only metric that matters.

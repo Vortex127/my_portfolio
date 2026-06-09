@@ -1,0 +1,64 @@
+---
+title: "Cogni.ai"
+category: engineering
+status: production
+year: "2024"
+tech:
+  - React.js
+  - JavaScript
+  - Google GenAI
+  - Firebase
+  - Three.js
+excerpt: "An AI-powered platform for lightning-fast summaries of complex articles and PDFs, with instant key insight extraction and a built-in forum for thought-provoking discussions."
+repo: ""
+live: ""
+---
+
+There is a particular kind of frustration that comes from staring at a 40-page research paper when you only need three things from it. Cogni.ai was built to remove that friction entirely.
+
+The product does three things well: it summarises complex documents at speed, extracts the key insights worth keeping, and provides a space to discuss what you have read with others who have read the same material.
+
+## The Problem
+
+Academic papers, long-form journalism, technical documentation, legal briefs — the volume of dense text a person is expected to process has never been higher. Existing tools either summarised too aggressively (losing nuance) or not at all. There was no middle layer between "read everything" and "read nothing."
+
+Cogni.ai occupies that middle layer.
+
+## Core Features
+
+### Document Processing
+
+Users upload a PDF or paste an article URL. The pipeline extracts clean text, chunks it semantically, and passes it through a summarisation model tuned to preserve argument structure rather than just surface sentences.
+
+The output is tiered: a one-paragraph overview, a bullet-point key insights list, and a full structured summary with section headings preserved. Users choose the depth they need.
+
+### Content Analysis
+
+Beyond summarisation, the analysis layer identifies:
+
+- Central claims and supporting evidence
+- Counterarguments the author addresses
+- Assumptions the text relies on
+- Questions the document leaves open
+
+This is particularly useful for research and academic work, where understanding the shape of an argument matters as much as its conclusion.
+
+### Discussion Forum
+
+Each document processed on the platform generates a persistent discussion thread. Users can comment on specific passages, respond to each other's interpretations, and build shared annotations over time.
+
+<PullQuote>
+Reading is solitary. Understanding is collaborative. The forum closes that gap.
+</PullQuote>
+
+The threading model is passage-anchored rather than document-level — comments attach to specific excerpts, so discussions stay grounded in the text.
+
+## Technical Approach
+
+The summarisation pipeline runs on chunked embeddings with a retrieval step before generation, which keeps the model grounded and reduces hallucination on technical content. Documents are processed asynchronously; users receive a notification when their summary is ready rather than waiting on a loading screen.
+
+The forum uses WebSockets for real-time updates — new comments appear without page refresh, and active threads show live participant counts.
+
+---
+
+Document processing is the easy part. Knowing what to do with what you have learned is the hard part. Cogni.ai handles the first so you can focus on the second.

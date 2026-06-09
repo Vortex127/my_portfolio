@@ -1,0 +1,52 @@
+---
+title: "Healthify"
+category: engineering
+status: production
+year: "2025"
+tech:
+  - React Native
+  - Supabase
+  - PostgreSQL
+  - Stream
+  - TypeScript
+
+excerpt: "A mobile platform connecting patients and doctors virtually through appointments, chat, and video calls — with personalised health recommendations and community support built in."
+repo: ""
+live: ""
+---
+
+Healthcare access is uneven. The gap between a patient who needs a doctor and a doctor who can help them is often not medical — it is logistical. Healthify was built to close that gap on a mobile screen.
+
+The platform works in both directions: patients get access to medical professionals and a community of people managing similar health journeys, and doctors get a structured environment to see patients, communicate clearly, and follow up without friction.
+
+## For Patients
+
+### Virtual Appointments
+
+Patients browse a directory of medical professionals filtered by specialty, availability, and language. Booking is in-app; reminders are automatic. Appointments happen over video call with a chat thread that persists after the call ends, so follow-up questions don't require booking a second session.
+
+### Personalised Health Recommendations
+
+After each consultation, doctors can leave structured health recommendations — medication notes, lifestyle adjustments, follow-up timelines — that appear in the patient's personal health record within the app. Recommendations are formatted for readability, not clinical shorthand.
+
+### Community Support
+
+Patients can join condition-specific communities: groups for chronic illness management, post-surgery recovery, mental health support, and general wellness. Communities are moderated and separated from the clinical layer — peer support is not a substitute for medical advice, and the app is designed so that distinction is always clear.
+
+## For Doctors
+
+Doctors have a separate interface with a daily schedule view, patient queue, consultation notes editor, and the ability to issue recommendations directly from within the call interface. Patient history is surfaced before each appointment so context doesn't need to be re-established every session.
+
+<PullQuote>
+The consultation ends. The care shouldn't.
+</PullQuote>
+
+## Technical Approach
+
+Video calls run on WebRTC with a TURN server fallback for restricted network environments — reliability matters more in healthcare than in most other contexts. Chat is real-time over WebSockets with end-to-end encryption. Patient data is stored with field-level encryption at rest.
+
+Firebase handles push notifications for appointment reminders and community activity. PostgreSQL stores structured clinical data; unstructured content (community posts, chat history) lives in a separate document store.
+
+---
+
+Healthify is the kind of product that only works if both sides trust it. Building that trust into the architecture — in the data model, the permissions layer, the separation between clinical and social features — was as important as building the features themselves.

@@ -16,7 +16,7 @@ export default function ContactPage() {
       {/* HEADER */}
       <section className="border-b border-ink px-6 md:px-10 py-16 md:py-24 grid grid-cols-12 gap-6 md:gap-10">
         <div className="col-span-12 md:col-span-3">
-          <div className="text-[10px] uppercase tracking-[0.3em] mb-3">§ 04 — Correspondence</div>
+          <div className="text-[10px] uppercase tracking-[0.3em] mb-3">§ 03 — Correspondence</div>
           <div className="font-display text-5xl leading-none">Letters</div>
           <div className="mt-6 text-[10px] uppercase tracking-[0.25em] opacity-70">
             Folio IV <br /> Two-week reply window

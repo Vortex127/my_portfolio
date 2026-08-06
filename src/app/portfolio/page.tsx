@@ -4,11 +4,11 @@ import { Masthead, Colophon } from "@/components/site-chrome";
 import { getAllPublications } from "@/lib/content";
 
 export const metadata: Metadata = {
-  title: "Publications — Asfand",
-  description: "A bibliography of essays, poems, and printed work by Asfand.",
+  title: "Portfolio — Asfand",
+  description: "A portfolio of essays, poems, and published work by Asfand.",
   openGraph: {
-    title: "Publications — Asfand",
-    description: "Essays, poems, and printed work in literary and technical journals.",
+    title: "Portfolio — Asfand",
+    description: "Essays, poems, and published work in literary journals.",
   },
 };
 
@@ -21,7 +21,7 @@ const FALLBACK_ENTRIES = [
     title: "Halt",
     venue: "The Aleph Review, Vol. IX",
     kind: "Poetry",
-    excerpt: "I learned the verb to halt from a compiler before I learned it from grief.",
+    excerpt: "A meditation on stillness and the weight of stopping mid-motion.",
   },
   {
     slug: null,
@@ -36,37 +36,37 @@ const FALLBACK_ENTRIES = [
     slug: null,
     code: "PUB.06",
     year: "2025",
-    title: "Syntactic Sugar",
+    title: "The Weight of Words",
     venue: "Offscreen Magazine, № 27",
     kind: "Essay",
-    excerpt: "On prose discipline inside UI copy — why the best interfaces read like edited sentences.",
+    excerpt: "On the discipline of prose and why every sentence must earn its place on the page.",
   },
   {
     slug: null,
     code: "PUB.05",
     year: "2024",
-    title: "The Architecture of Meaning in Code",
+    title: "The Architecture of Meaning",
     venue: "A List Apart",
     kind: "Essay",
-    excerpt: "A long-form essay on naming, structure, and the moral weight of an identifier.",
+    excerpt: "A long-form essay on structure, naming, and the moral weight of language.",
   },
   {
     slug: null,
     code: "PUB.04",
     year: "2024",
-    title: "Compile",
+    title: "Between Languages",
     venue: "Papercuts, Issue 24",
     kind: "Poetry",
-    excerpt: "Three short pieces on translation between languages.",
+    excerpt: "Three short pieces on translation and what carries across borders.",
   },
   {
     slug: null,
     code: "PUB.03",
     year: "2023",
-    title: "Documentation as a Core Product",
+    title: "On Form and Function",
     venue: "Increment, Issue 17",
     kind: "Criticism",
-    excerpt: "Argues that documentation is not paperwork around the product — it is the product.",
+    excerpt: "Argues that clarity is not decoration—it is the work itself.",
   },
   {
     slug: null,
@@ -81,10 +81,10 @@ const FALLBACK_ENTRIES = [
     slug: null,
     code: "PUB.01",
     year: "2021",
-    title: "On Working in Two Languages",
+    title: "On Language as Craft",
     venue: "The Karachi Review",
     kind: "Interview",
-    excerpt: "A conversation about poems, pull requests, and doing both before breakfast.",
+    excerpt: "A conversation about form, precision, and the work of making things with words.",
   },
 ];
 
@@ -112,18 +112,16 @@ export default function PublicationsPage() {
       {/* HEADER */}
       <section className="border-b border-ink px-6 md:px-10 py-16 md:py-24 grid grid-cols-12 gap-6 md:gap-10">
         <div className="col-span-12 md:col-span-3">
-          <div className="text-[10px] uppercase tracking-[0.3em] mb-3">§ 02 — Bibliography</div>
-          <div className="font-display text-5xl leading-none">Publications</div>
+          <div className="text-[10px] uppercase tracking-[0.3em] mb-3">§ 02 — Selected Works</div>
+          <div className="font-display text-5xl leading-none">Portfolio</div>
         </div>
         <div className="col-span-12 md:col-span-8 md:col-start-5">
           <h1 className="font-display text-5xl md:text-7xl lg:text-8xl leading-[0.95] tracking-[-0.03em] reveal">
-            Things put into print,{" "}
-            <span className="italic text-ink-soft">in order of recency.</span>
+            Individual pieces,{" "}
+            <span className="italic text-ink-soft">collected and annotated.</span>
           </h1>
           <p className="mt-8 font-serif text-xl md:text-2xl leading-snug max-w-2xl text-ink-soft">
-            Poems, essays, criticism, and one translation suite. A handful of
-            pieces are pay-walled or paper-only; reading copies are available on
-            request.
+            Poems, essays, criticism, translations, and commissioned work published in literary journals and magazines. Each piece can be read here or requested in its original printed form.
           </p>
         </div>
       </section>

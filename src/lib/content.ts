@@ -3,7 +3,7 @@ import path from "path";
 import matter from "gray-matter";
 import readingTime from "reading-time";
 
-const CONTENT_DIR = path.join(process.cwd(), "content", "publications");
+const CONTENT_DIR = path.join(process.cwd(), "content", "portfolio");
 
 export type ContentType = "poem" | "article" | "manual";
 

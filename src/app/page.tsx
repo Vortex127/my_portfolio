@@ -2,33 +2,11 @@ import type { Metadata } from "next";
 import { Masthead, Colophon } from "@/components/site-chrome";
 
 export const metadata: Metadata = {
-  title: "Asfand — Writer / Engineer",
-  description: "Editorial portfolio of a published poet and software developer.",
+  title: "Asfand — Writer",
+  description: "Editorial portfolio of a published poet and writer.",
 };
 
 // — illustrations ————————————————————————————————————————
-const Terminal = () => (
-  <svg viewBox="0 0 320 220" className="w-full h-auto" fill="none" stroke="currentColor" strokeWidth="2.2">
-    <rect x="40" y="40" width="180" height="120" />
-    <rect x="40" y="40" width="180" height="16" fill="currentColor" />
-    <circle cx="52" cy="48" r="3" fill="var(--paper)" />
-    <circle cx="62" cy="48" r="3" fill="var(--paper)" />
-    <circle cx="72" cy="48" r="3" fill="var(--paper)" />
-    <line x1="56" y1="80" x2="180" y2="80" />
-    <line x1="56" y1="96" x2="160" y2="96" />
-    <line x1="56" y1="112" x2="190" y2="112" />
-    <line x1="56" y1="128" x2="140" y2="128" />
-    <rect x="220" y="20" width="40" height="40" />
-    <line x1="232" y1="32" x2="248" y2="32" />
-    <line x1="232" y1="40" x2="248" y2="40" />
-    <line x1="232" y1="48" x2="240" y2="48" />
-    <line x1="226" y1="8" x2="232" y2="14" />
-    <line x1="234" y1="6" x2="238" y2="14" />
-    <line x1="244" y1="6" x2="244" y2="14" />
-    <g className="text-ink"><rect x="220" y="120" width="80" height="60" className="halftone" /></g>
-  </svg>
-);
-
 const Manuscript = () => (
   <svg viewBox="0 0 320 220" className="w-full h-auto" fill="none" stroke="currentColor" strokeWidth="2.2">
     <polygon points="40,180 280,180 220,80" />
@@ -44,6 +22,22 @@ const Manuscript = () => (
     <polygon points="180,60 188,68 176,72" fill="currentColor" />
     <rect x="250" y="150" width="30" height="30" />
     <ellipse cx="225" cy="170" rx="10" ry="4" />
+  </svg>
+);
+
+const Quill = () => (
+  <svg viewBox="0 0 320 220" className="w-full h-auto" fill="none" stroke="currentColor" strokeWidth="2.2">
+    <path d="M280,20 Q200,40 160,120 L140,180" strokeWidth="3" />
+    <path d="M280,20 L270,35 L285,30 Z" fill="currentColor" />
+    <circle cx="140" cy="180" r="15" />
+    <line x1="130" y1="190" x2="150" y2="170" />
+    <rect x="40" y="100" width="80" height="100" />
+    <line x1="55" y1="115" x2="105" y2="115" />
+    <line x1="55" y1="130" x2="100" y2="130" />
+    <line x1="55" y1="145" x2="108" y2="145" />
+    <line x1="55" y1="160" x2="95" y2="160" />
+    <line x1="55" y1="175" x2="105" y2="175" />
+    <rect x="210" y="140" width="50" height="60" className="halftone" />
   </svg>
 );
 
@@ -118,17 +112,14 @@ export default function Index() {
                 <em className="italic font-normal">Asfand</em>
               </span>
               <span className="block reveal text-ink-soft" style={{ animationDelay: "320ms" }}>
-                writes &amp;
-              </span>
-              <span className="block reveal" style={{ animationDelay: "460ms" }}>
-                ships.
+                writes.
               </span>
             </h1>
 
             <div className="mt-auto pt-12 grid grid-cols-12 gap-6 reveal" style={{ animationDelay: "700ms" }}>
               <p className="col-span-12 md:col-span-7 font-serif italic text-lg md:text-xl leading-snug">
-                A line of verse and a line of code are the same gesture, a person
-                deciding what to keep and what to let fall away.
+                Every word is a choice—what stays on the page, what falls away. 
+                The work is in knowing which is which.
               </p>
               <div className="col-span-12 md:col-span-5 text-[10px] uppercase tracking-[0.25em] space-y-1 self-end md:text-right">
               </div>
@@ -141,11 +132,11 @@ export default function Index() {
             <span className="absolute bottom-6 right-6 font-display text-2xl">丘</span>
 
             <div className="w-full text-[10px] uppercase tracking-[0.3em] flex justify-between mt-0.5 mr-1.25">
-              <span>Plate I</span><span>Two Crafts, One Hand</span>
+              <span>Plate I</span><span>The Writer's Instruments</span>
             </div>
 
             <div className="grid grid-cols-2 gap-8 w-full my-8 text-ink">
-              <Terminal />
+              <Quill />
               <Manuscript />
             </div>
 
@@ -168,20 +159,16 @@ export default function Index() {
             <div className="text-[10px] uppercase tracking-[0.3em] mb-3">§ 01 — Note</div>
             <div className="font-display text-5xl leading-none">About</div>
             <div className="mt-6 text-[10px] uppercase tracking-[0.25em] opacity-70">
-              On working <br/> in two languages
+              On language <br/> &amp; craft
             </div>
           </div>
         </div>
         <div className="col-span-12 md:col-span-7 md:col-start-5">
           <p className="font-serif text-2xl md:text-[2rem] leading-[1.35] tracking-[-0.005em]">
-            I write content and I write code. The instruments differ  <span className="italic"> a notebook, a terminal</span>, but the work is
-            the same: arrange a small number of true things in an order that
-            <em className="italic"> earns</em> the silence after them.
+            I write with deliberation. Each piece begins with a question about what language can hold, and what it should be asked to carry. The work is in arranging a small number of true things in an order that <em className="italic">earns</em> the silence after them.
           </p>
           <p className="mt-8 font-serif text-lg leading-relaxed text-ink-soft max-w-prose">
-            Published in literary quarterlies for the last 6 years and writing code for the last three. I tend to take on work where the prose and the
-            architecture refuse to be separated; documentation as product, brand
-            voice for technical companies, interfaces that read like sentences.
+            Published in literary quarterlies for the last six years. I work across forms—poetry, essays, criticism, long-form narrative—wherever precision and voice matter most. Every sentence is an argument for its own existence.
           </p>
         </div>
       </section>
@@ -212,16 +199,25 @@ export default function Index() {
               § Bibliography — assembling
             </div>
             <p className="font-serif italic text-xl md:text-2xl text-ink-soft max-w-xl leading-snug">
-              A list of anthologies, literary journals, and printed collections
-              this work has appeared in. Being compiled shortly.
+              A list of anthologies
+              this work has appeared in.
             </p>
-            <a
-              href="/publications"
-              className="group inline-flex items-center gap-3 text-[10px] uppercase tracking-[0.3em] border border-ink px-6 py-3 hover:bg-ink hover:text-paper transition-colors mt-2"
-            >
-              <span>View all publications</span>
-              <span className="transition-transform duration-500 group-hover:translate-x-1">→</span>
-            </a>
+            <div className="flex gap-4">
+              <a
+                href="/portfolio"
+                className="group inline-flex items-center gap-3 text-[10px] uppercase tracking-[0.3em] border border-ink px-6 py-3 hover:bg-ink hover:text-paper transition-colors mt-2"
+              >
+                <span>View portfolio</span>
+                <span className="transition-transform duration-500 group-hover:translate-x-1">→</span>
+              </a>
+              <a
+                href="/books"
+                className="group inline-flex items-center gap-3 text-[10px] uppercase tracking-[0.3em] border border-ink px-6 py-3 hover:bg-ink hover:text-paper transition-colors mt-2"
+              >
+                <span>View books</span>
+                <span className="transition-transform duration-500 group-hover:translate-x-1">→</span>
+              </a>
+            </div>
           </div>
         </div>
 
@@ -256,16 +252,16 @@ export default function Index() {
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
 
-              {/* Writing */}
+              {/* Literary Forms */}
               <div>
-                <div className="text-[10px] uppercase tracking-[0.3em] opacity-50 mb-4">Writing</div>
+                <div className="text-[10px] uppercase tracking-[0.3em] opacity-50 mb-4">Literary Forms</div>
                 <ul className="space-y-3">
                   {[
-                    ["Content Strategy", "Brand voice, editorial systems, content ops"],
-                    ["Technical Writing", "Docs-as-product, API docs, developer content"],
-                    ["Copywriting", "UI copy, onboarding flows, conversion writing"],
-                    ["Editorial", "Long-form essays, criticism, literary journalism"],
                     ["Poetry", "Published in literary quarterlies since 2020"],
+                    ["Essays", "Long-form criticism and cultural commentary"],
+                    ["Narrative", "Short fiction and creative nonfiction"],
+                    ["Reviews", "Literary and cultural criticism"],
+                    ["Editorial", "Commissioned pieces and feature journalism"],
                   ].map(([skill, note]) => (
                     <li key={skill} className="grid grid-cols-[1fr_auto] gap-4 border-b border-[var(--rule)] pb-3">
                       <span className="font-serif text-base">{skill}</span>
@@ -275,13 +271,15 @@ export default function Index() {
                 </ul>
               </div>
 
-              {/* Engineering */}
+              {/* Professional Writing */}
               <div>
-                <div className="text-[10px] uppercase tracking-[0.3em] opacity-50 mb-4">Engineering</div>
+                <div className="text-[10px] uppercase tracking-[0.3em] opacity-50 mb-4">Professional Writing</div>
                 <ul className="space-y-3">
                   {[
-                    ["Frontend", "React.js, TypeScript, Next.js, Tailwind CSS, Lynx, React Native, Astro.js"],
-                    ["Backend", "Node.js, Firebase, PostgreSQL, Supabase, MongoDB, Mongoose"],
+                    ["Content Strategy", "Brand voice, editorial systems, content ops"],
+                    ["Copywriting", "Marketing copy, brand messaging, campaigns"],
+                    ["Feature Writing", "In-depth articles and profiles"],
+                    ["Content Creation", "Editorial planning and content development"],
                   ].map(([skill, note]) => (
                     <li key={skill} className="grid grid-cols-[1fr_auto] gap-4 border-b border-[var(--rule)] pb-3">
                       <span className="font-serif text-base">{skill}</span>
@@ -300,7 +298,7 @@ export default function Index() {
       {/* CONTACT */}
       <section className="px-6 md:px-10 py-24 md:py-36 grid grid-cols-12 gap-6 md:gap-10">
         <div className="col-span-12 md:col-span-4 text-[10px] uppercase tracking-[0.3em]">
-          § 04 — Correspondence
+          § 03 — Correspondence
         </div>
         <div className="col-span-12 md:col-span-8">
           <h2 className="font-display text-5xl md:text-7xl lg:text-8xl leading-[0.95] tracking-[-0.03em]">

@@ -3,12 +3,12 @@ import "../styles.css";
 import { Providers } from "./providers";
 
 export const metadata: Metadata = {
-  title: "Asfand — Writer / Engineer",
-  description: "Asfand is a published poet and software developer. Editorial portfolio of writing and code.",
+  title: "Asfand — Writer",
+  description: "Asfand is a published poet and writer. Editorial portfolio of literary work and publications.",
   authors: [{ name: "Asfand" }],
   openGraph: {
-    title: "Asfand — Writer / Engineer",
-    description: "Published poet. Software developer. Language as craft, logic as craft.",
+    title: "Asfand — Writer",
+    description: "Published poet and writer. Language as craft.",
     type: "website",
   },
   twitter: {

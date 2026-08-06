@@ -18,16 +18,16 @@ export function Masthead() {
             Index
           </Link>
           <span className="opacity-50">/</span>
-          <Link href="/publications" className={linkCls("/publications")}>
-            Publications
+          <Link href="/portfolio" className={linkCls("/portfolio")}>
+            Portfolio
+          </Link>
+          <span className="opacity-50">/</span>
+          <Link href="/books" className={linkCls("/books")}>
+            Books
           </Link>
           <span className="opacity-50">/</span>
           <Link href="/contact" className={linkCls("/contact")}>
             Correspondence
-          </Link>
-          <span className="opacity-50 hidden md:inline">/</span>
-          <Link href="/projects" className={linkCls("/projects")}>
-            Projects
           </Link>
         </nav>
         <div className="flex gap-4 items-center">

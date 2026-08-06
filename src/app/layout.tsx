@@ -3,11 +3,11 @@ import "../styles.css";
 import { Providers } from "./providers";
 
 export const metadata: Metadata = {
-  title: "Asfand — Writer",
+  title: "Asfandyar — Writer",
   description: "Asfand is a published poet and writer. Editorial portfolio of literary work and publications.",
-  authors: [{ name: "Asfand" }],
+  authors: [{ name: "Mirza Asfandyar Baig" }],
   openGraph: {
-    title: "Asfand — Writer",
+    title: "Asfandyar — Writer",
     description: "Published poet and writer. Language as craft.",
     type: "website",
   },
@@ -24,6 +24,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
+        <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link

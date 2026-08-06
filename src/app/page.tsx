@@ -175,17 +175,6 @@ export default function Index() {
 
       {/* RECORDED OUTPUT — published books placeholder */}
       <section className="border-b border-ink relative">
-        <div className="px-6 md:px-10 py-10 grid grid-cols-12 gap-6 items-end border-b border-ink">
-          <div className="col-span-6 md:col-span-3 text-[10px] uppercase tracking-[0.3em]">
-            Recorded Output
-          </div>
-          <div className="col-span-6 md:col-span-7 font-display text-4xl md:text-5xl leading-none">
-            Books & journals.
-          </div>
-          <div className="hidden md:block col-span-2 text-right text-[10px] uppercase tracking-[0.3em]">
-            Coming soon
-          </div>
-        </div>
 
         <div className="grid grid-cols-12">
           <aside className="hidden md:flex col-span-1 border-r border-ink items-start justify-center pt-10">
